@@ -1,0 +1,19 @@
+
+## Implementation Details
+
+### Robot Description
+- FR3 robot URDF used
+- TF published using robot_state_publisher
+
+### Camera Mounting
+- Camera attached to fr3_hand using static TF
+- Eye-in-hand configuration
+
+### Perception Simulation
+- Object pose simulated as object_frame relative to camera_link
+- TF2 used to compute object pose in robot base frame
+
+### Verification
+Command used to verify transformation:
+```bash
+ros2 run tf2_ros tf2_echo world object_frame
